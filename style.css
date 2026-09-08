@@ -17,7 +17,7 @@ body {
   background-image: linear-gradient(
     to top right,
     rgba(255, 0, 0, 0),
-    rgba(106, 130, 239, 0.607)
+    rgba(76, 188, 223, 0.607)
   );
 }
 
@@ -163,7 +163,7 @@ header {
 
 #photo {
   width: 400px;
-  height: 600px;
+  height: 450px;
   object-fit: cover;
   position: relative;
   object-position: top;
